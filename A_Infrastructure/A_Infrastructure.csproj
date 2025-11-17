@@ -8,6 +8,9 @@
     </PropertyGroup>
 
     <ItemGroup>
+      <Folder Include="DataPreperation\SopkarlToVagnatverk\" />
+      <Folder Include="DataPreperation\Sopkarl\" />
+      <Folder Include="DataPreperation\Vagnatverk\" />
       <Folder Include="Files\KorlistaFromKommun\" />
       <Folder Include="Files\TempFiles\Csv\" />
       <Folder Include="Files\TempFiles\Gpkg\" />

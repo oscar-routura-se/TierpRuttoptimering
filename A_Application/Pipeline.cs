@@ -7,10 +7,11 @@ public class Pipeline
 {
     public void Run()
     {
-        SopkarlDataPrep.Execute();
-        SopkarlToGpkg.Execute();
-        
-        VagnatverkDataPrep.Execute();
-        VagnatverkToGpkg.Execute();
+        Console.WriteLine("hej");
+        //SopkarlDataPrep.Execute();
+        // SopkarlToGpkg.Execute();
+        //
+        // VagnatverkDataPrep.Execute();
+        // VagnatverkToGpkg.Execute();
     }
 }

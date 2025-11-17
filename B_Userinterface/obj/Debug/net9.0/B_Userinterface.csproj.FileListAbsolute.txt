@@ -1,0 +1,15 @@
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\bin\Debug\net9.0\B_Userinterface.exe
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\bin\Debug\net9.0\B_Userinterface.deps.json
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\bin\Debug\net9.0\B_Userinterface.runtimeconfig.json
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\bin\Debug\net9.0\B_Userinterface.dll
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\bin\Debug\net9.0\B_Userinterface.pdb
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\B_Userinterface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\B_Userinterface.AssemblyInfoInputs.cache
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\B_Userinterface.AssemblyInfo.cs
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\B_Userinterface.csproj.CoreCompileInputs.cache
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\B_Userinterface.sourcelink.json
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\B_Userinterface.dll
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\refint\B_Userinterface.dll
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\B_Userinterface.pdb
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\B_Userinterface.genruntimeconfig.cache
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\B_Userinterface\obj\Debug\net9.0\ref\B_Userinterface.dll

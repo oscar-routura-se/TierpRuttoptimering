@@ -5,12 +5,12 @@ public static class SopkarlDataPrep
     public static void Execute()
     {
         // <--- Skapar kopior utifrån Antal --->
-        SUAmoutCorrector.ExpandAntal();
+        //SUAmoutCorrector.ExpandAntal();
             
         // <--- Uppdaterar frekvenskod H80 -> H800 --->
-        SUFrequencyCorrector.UpdateDisposalFrequencyCode();
+        //SUFrequencyCorrector.UpdateDisposalFrequencyCode();
 
         // <--- Förbereder ServiceListan för klustring --->
-        SUDataProcessor.ProcessCsv();
+        //SUDataProcessor.ProcessCsv();
     }
 }    
