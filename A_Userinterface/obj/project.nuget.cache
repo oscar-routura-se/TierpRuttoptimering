@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "dgSpecHash": "3DOwSBJa7h4=",
-  "success": false,
+  "dgSpecHash": "07sK1wN4oMo=",
+  "success": true,
   "projectFilePath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Userinterface\\A_Userinterface.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\oscar\\.nuget\\packages\\avalonia\\11.3.3\\avalonia.11.3.3.nupkg.sha512",
@@ -25,7 +25,13 @@
     "C:\\Users\\oscar\\.nuget\\packages\\mathnet.numerics\\6.0.0-beta2\\mathnet.numerics.6.0.0-beta2.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\maxrev.gdal.core\\3.11.3.339\\maxrev.gdal.core.3.11.3.339.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\maxrev.gdal.macosruntime.minimal.arm64\\3.11.3.339\\maxrev.gdal.macosruntime.minimal.arm64.3.11.3.339.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\maxrev.gdal.windowsruntime.minimal\\3.11.3.339\\maxrev.gdal.windowsruntime.minimal.3.11.3.339.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\microcom.runtime\\0.11.0\\microcom.runtime.0.11.0.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\microsoft.data.sqlite\\10.0.0-preview.7.25380.108\\microsoft.data.sqlite.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.0-preview.7.25380.108\\microsoft.data.sqlite.core.10.0.0-preview.7.25380.108.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\nettopologysuite\\2.6.0\\nettopologysuite.2.6.0.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\nettopologysuite.features\\2.2.0\\nettopologysuite.features.2.2.0.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\nettopologysuite.io.geopackage\\2.0.0\\nettopologysuite.io.geopackage.2.0.0.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\pharmacist.common\\1.8.1\\pharmacist.common.1.8.1.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\reactiveui\\20.1.1\\reactiveui.20.1.1.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\skiasharp\\2.88.9\\skiasharp.2.88.9.nupkg.sha512",
@@ -34,38 +40,15 @@
     "C:\\Users\\oscar\\.nuget\\packages\\skiasharp.nativeassets.webassembly\\2.88.9\\skiasharp.nativeassets.webassembly.2.88.9.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\skiasharp.nativeassets.win32\\2.88.9\\skiasharp.nativeassets.win32.2.88.9.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\splat\\15.1.1\\splat.15.1.1.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.11\\sqlitepclraw.bundle_e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\sqlitepclraw.core\\2.1.11\\sqlitepclraw.core.2.1.11.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.11\\sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.11\\sqlitepclraw.provider.e_sqlite3.2.1.11.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\system.io.pipelines\\8.0.0\\system.io.pipelines.8.0.0.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\system.reactive\\6.0.1\\system.reactive.6.0.1.nupkg.sha512",
     "C:\\Users\\oscar\\.nuget\\packages\\tmds.dbus.protocol\\0.21.2\\tmds.dbus.protocol.0.21.2.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1104",
-      "level": "Error",
-      "message": "Unable to find project 'C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Application\\Application.csproj'. Check that the project reference is valid and that the project file exists.",
-      "libraryId": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Application\\Application.csproj",
-      "targetGraphs": [
-        "net9.0"
-      ]
-    },
-    {
-      "code": "NU1104",
-      "level": "Error",
-      "message": "Unable to find project 'C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\Domain.csproj'. Check that the project reference is valid and that the project file exists.",
-      "libraryId": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\Domain.csproj",
-      "targetGraphs": [
-        "net9.0"
-      ]
-    },
-    {
-      "code": "NU1104",
-      "level": "Error",
-      "message": "Unable to find project 'C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\Infrastructure.csproj'. Check that the project reference is valid and that the project file exists.",
-      "libraryId": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\Infrastructure.csproj",
-      "targetGraphs": [
-        "net9.0"
-      ]
-    }
-  ]
+  "logs": []
 }

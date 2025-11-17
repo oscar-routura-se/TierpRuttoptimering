@@ -15,9 +15,9 @@
         <PackageReference Include="MathNet.Numerics" Version="6.0.0-beta2" />
         <PackageReference Include="MaxRev.Gdal.Core" Version="3.11.3.339" />
         <PackageReference Include="MaxRev.Gdal.MacosRuntime.Minimal.arm64" Version="3.11.3.339" />
-        <ProjectReference Include="..\A_Application\Application.csproj" />
-        <ProjectReference Include="..\A_Domain\Domain.csproj" />
-        <ProjectReference Include="..\A_Infrastructure\Infrastructure.csproj" />
+        <ProjectReference Include="..\A_Application\A_Application.csproj" />
+        <ProjectReference Include="..\A_Domain\A_Domain.csproj" />
+        <ProjectReference Include="..\A_Infrastructure\A_Infrastructure.csproj" />
     </ItemGroup>
 
 </Project>

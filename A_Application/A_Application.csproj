@@ -8,7 +8,7 @@
     </PropertyGroup>
     
     <ItemGroup>
-        <ProjectReference Include="..\A_Infrastructure\Infrastructure.csproj" />
+        <ProjectReference Include="..\A_Infrastructure\A_Infrastructure.csproj" />
     </ItemGroup>
 
     <ItemGroup>

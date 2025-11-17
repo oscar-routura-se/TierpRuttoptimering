@@ -1,4 +1,5 @@
-﻿using  
+﻿using Application;
+
 // Referens till ditt A_Application-projekt
 
 namespace Userinterface
@@ -10,7 +11,7 @@ namespace Userinterface
             Console.WriteLine("Applikationen startar...");
 
             // Skapa en instans av din applikationsservice s
-            var appService = new ApplicationService();
+            var appService = new Pipeline();
 
             // Kör applikationen
             appService.Run();

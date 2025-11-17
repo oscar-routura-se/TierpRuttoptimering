@@ -7,4 +7,10 @@
         <RootNamespace>Infrastructure</RootNamespace>
     </PropertyGroup>
 
+    <ItemGroup>
+      <Folder Include="Files\KorlistaFromKommun\" />
+      <Folder Include="Files\TempFiles\Csv\" />
+      <Folder Include="Files\TempFiles\Gpkg\" />
+    </ItemGroup>
+
 </Project>

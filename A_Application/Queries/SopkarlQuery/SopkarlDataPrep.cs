@@ -1,8 +1,8 @@
 namespace Application.Queries.SopkarlQuery;
 
-public static class SUDataPreperation
+public static class SopkarlDataPrep
 {
-    public static void Prepare()
+    public static void Execute()
     {
         // <--- Skapar kopior utifrån Antal --->
         SUAmoutCorrector.ExpandAntal();
