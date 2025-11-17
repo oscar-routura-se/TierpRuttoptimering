@@ -1,11 +1,46 @@
 {
   "version": 3,
   "targets": {
-    "net9.0": {}
+    "net9.0": {
+      "A_Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/A_Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/A_Domain.dll": {}
+        }
+      },
+      "D_Common/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/D_Common.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/D_Common.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "A_Domain/1.0.0": {
+      "type": "project",
+      "path": "../A_Domain/A_Domain.csproj",
+      "msbuildProject": "../A_Domain/A_Domain.csproj"
+    },
+    "D_Common/1.0.0": {
+      "type": "project",
+      "path": "../D_Common/D_Common.csproj",
+      "msbuildProject": "../D_Common/D_Common.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net9.0": []
+    "net9.0": [
+      "A_Domain >= 1.0.0",
+      "D_Common >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\oscar\\.nuget\\packages\\": {}
@@ -31,7 +66,14 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj": {
+              "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj"
+            },
+            "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj": {
+              "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

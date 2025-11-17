@@ -2065,6 +2065,7 @@
         "framework": ".NETCoreApp,Version=v9.0",
         "dependencies": {
           "A_Infrastructure": "1.0.0",
+          "D_Common": "1.0.0",
           "MathNet.Numerics": "6.0.0-beta2",
           "MaxRev.Gdal.Core": "3.11.3.339",
           "MaxRev.Gdal.WindowsRuntime.Minimal": "3.11.3.339",
@@ -2093,11 +2094,25 @@
       "A_Infrastructure/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "A_Domain": "1.0.0",
+          "D_Common": "1.0.0"
+        },
         "compile": {
           "bin/placeholder/A_Infrastructure.dll": {}
         },
         "runtime": {
           "bin/placeholder/A_Infrastructure.dll": {}
+        }
+      },
+      "D_Common/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/D_Common.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/D_Common.dll": {}
         }
       }
     }
@@ -3651,6 +3666,11 @@
       "type": "project",
       "path": "../A_Infrastructure/A_Infrastructure.csproj",
       "msbuildProject": "../A_Infrastructure/A_Infrastructure.csproj"
+    },
+    "D_Common/1.0.0": {
+      "type": "project",
+      "path": "../D_Common/D_Common.csproj",
+      "msbuildProject": "../D_Common/D_Common.csproj"
     }
   },
   "projectFileDependencyGroups": {

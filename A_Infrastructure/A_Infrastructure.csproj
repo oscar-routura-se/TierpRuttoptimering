@@ -4,10 +4,19 @@
         <TargetFramework>net9.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
-        <RootNamespace>Infrastructure</RootNamespace>
     </PropertyGroup>
-
+    
     <ItemGroup>
+    <ProjectReference Include="..\D_Common\D_Common.csproj" />
+    </ItemGroup>
+    
+    <ItemGroup>
+        <ProjectReference Include="..\A_Domain\A_Domain.csproj" />
+    </ItemGroup>
+    
+    <ItemGroup>
+      <Folder Include="DataPreperation\SopkarlToVagnatverk\" />
+      <Folder Include="DataPreperation\Vagnatverk\" />
       <Folder Include="Files\KorlistaFromKommun\" />
       <Folder Include="Files\TempFiles\Csv\" />
       <Folder Include="Files\TempFiles\Gpkg\" />

@@ -1,14 +1,14 @@
-﻿using Application;
+﻿using A_Application;
 
 // Referens till ditt A_Application-projekt
 
-namespace Userinterface
+namespace A_Userinterface
 {
     class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Applikationen startar...");
+            Console.WriteLine("dataprep-applikationen startar...");
 
             // Skapa en instans av din applikationsservice s
             var appService = new Pipeline();
@@ -16,7 +16,7 @@ namespace Userinterface
             // Kör applikationen
             appService.Run();
 
-            Console.WriteLine("Applikationen avslutades.");
+            Console.WriteLine("dataprep-applikationen avslutades.");
         }
     }
 }

@@ -1,0 +1,12 @@
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\bin\Debug\net9.0\D_Common.deps.json
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\bin\Debug\net9.0\D_Common.dll
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\bin\Debug\net9.0\D_Common.pdb
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Common.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Common.AssemblyInfoInputs.cache
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Common.AssemblyInfo.cs
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Common.csproj.CoreCompileInputs.cache
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Common.sourcelink.json
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Common.dll
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\refint\D_Common.dll
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Common.pdb
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\ref\D_Common.dll
