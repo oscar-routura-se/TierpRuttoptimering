@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <PackageReference Include="Avalonia" Version="11.3.3" />
+        <PackageReference Include="Avalonia.Desktop" Version="11.3.3" />
+        <PackageReference Include="Avalonia.ReactiveUI" Version="11.3.3" />
+        <PackageReference Include="Avalonia.ReactiveUI.Events" Version="0.10.22" />
+        <PackageReference Include="MathNet.Numerics" Version="6.0.0-beta2" />
+        <PackageReference Include="MaxRev.Gdal.Core" Version="3.11.3.339" />
+        <PackageReference Include="MaxRev.Gdal.MacosRuntime.Minimal.arm64" Version="3.11.3.339" />
+        <ProjectReference Include="..\A_Application\Application.csproj" />
+        <ProjectReference Include="..\A_Domain\Domain.csproj" />
+        <ProjectReference Include="..\A_Infrastructure\Infrastructure.csproj" />
+    </ItemGroup>
+
+</Project>
