@@ -10,31 +10,18 @@
         "dependencies": {
           "A_Infrastructure": "1.0.0",
           "D_Common": "1.0.0",
-          "MathNet.Numerics": "6.0.0-beta2",
-          "MaxRev.Gdal.Core": "3.11.3.339",
-          "MaxRev.Gdal.WindowsRuntime.Minimal": "3.11.3.339",
-          "Microsoft.Data.Sqlite": "10.0.0-preview.7.25380.108",
-          "NetTopologySuite": "2.6.0",
-          "NetTopologySuite.Features": "2.2.0",
-          "NetTopologySuite.IO.GeoPackage": "2.0.0"
+          "MaxRev.Gdal.Core": "3.12.0.397",
+          "MaxRev.Gdal.WindowsRuntime.Minimal": "3.12.0.400"
         },
         "runtime": {
           "A_Application.dll": {}
         }
       },
-      "MathNet.Numerics/6.0.0-beta2": {
-        "runtime": {
-          "lib/net8.0/MathNet.Numerics.dll": {
-            "assemblyVersion": "6.0.0.0",
-            "fileVersion": "6.0.0.0"
-          }
-        }
-      },
-      "MaxRev.Gdal.Core/3.11.3.339": {
+      "MaxRev.Gdal.Core/3.12.0.397": {
         "runtime": {
           "lib/net9.0/MaxRev.Gdal.Core.dll": {
-            "assemblyVersion": "3.11.3.339",
-            "fileVersion": "3.11.3.339"
+            "assemblyVersion": "3.12.0.397",
+            "fileVersion": "3.12.0.397"
           }
         },
         "runtimeTargets": {
@@ -243,6 +230,11 @@
             "assetType": "native",
             "fileVersion": "0.0.0.0"
           },
+          "runtimes/any/native/gdal-data/grib2_table_4_2_0_22.csv": {
+            "rid": "any",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
           "runtimes/any/native/gdal-data/grib2_table_4_2_0_3.csv": {
             "rid": "any",
             "assetType": "native",
@@ -328,6 +320,11 @@
             "assetType": "native",
             "fileVersion": "0.0.0.0"
           },
+          "runtimes/any/native/gdal-data/grib2_table_4_2_20_3.csv": {
+            "rid": "any",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
           "runtimes/any/native/gdal-data/grib2_table_4_2_2_0.csv": {
             "rid": "any",
             "assetType": "native",
@@ -349,6 +346,11 @@
             "fileVersion": "0.0.0.0"
           },
           "runtimes/any/native/gdal-data/grib2_table_4_2_2_6.csv": {
+            "rid": "any",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/any/native/gdal-data/grib2_table_4_2_2_7.csv": {
             "rid": "any",
             "assetType": "native",
             "fileVersion": "0.0.0.0"
@@ -830,11 +832,11 @@
           }
         }
       },
-      "MaxRev.Gdal.WindowsRuntime.Minimal/3.11.3.339": {
+      "MaxRev.Gdal.WindowsRuntime.Minimal/3.12.0.400": {
         "runtime": {
           "lib/net8.0/MaxRev.Gdal.WindowsRuntime.Minimal.dll": {
-            "assemblyVersion": "3.11.3.339",
-            "fileVersion": "3.11.3.339"
+            "assemblyVersion": "3.12.0.400",
+            "fileVersion": "3.12.0.400"
           }
         },
         "runtimeTargets": {
@@ -842,6 +844,11 @@
             "rid": "win-x64",
             "assetType": "native",
             "fileVersion": "14.0.0.24333"
+          },
+          "runtimes/win-x64/native/arrow.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/blosc.dll": {
             "rid": "win-x64",
@@ -891,7 +898,7 @@
           "runtimes/win-x64/native/gdal.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "3.11.3.0"
+            "fileVersion": "3.12.0.0"
           },
           "runtimes/win-x64/native/gdal_wrap.dll": {
             "rid": "win-x64",
@@ -971,7 +978,7 @@
           "runtimes/win-x64/native/libcrypto-3-x64.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "3.4.0.0"
+            "fileVersion": "3.5.0.0"
           },
           "runtimes/win-x64/native/libcurl.dll": {
             "rid": "win-x64",
@@ -1006,7 +1013,7 @@
           "runtimes/win-x64/native/libssl-3-x64.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "3.4.0.0"
+            "fileVersion": "3.5.0.0"
           },
           "runtimes/win-x64/native/libwebp.dll": {
             "rid": "win-x64",
@@ -1041,7 +1048,7 @@
           "runtimes/win-x64/native/msvcp140.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "14.44.35211.0"
+            "fileVersion": "14.42.34433.0"
           },
           "runtimes/win-x64/native/msvcp140_1.dll": {
             "rid": "win-x64",
@@ -1083,6 +1090,11 @@
             "assetType": "native",
             "fileVersion": "0.0.0.0"
           },
+          "runtimes/win-x64/native/parquet.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
           "runtimes/win-x64/native/pcre2-8.dll": {
             "rid": "win-x64",
             "assetType": "native",
@@ -1094,6 +1106,11 @@
             "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/proj_9.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/snappy.dll": {
             "rid": "win-x64",
             "assetType": "native",
             "fileVersion": "0.0.0.0"
@@ -1126,12 +1143,12 @@
           "runtimes/win-x64/native/vcruntime140.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "14.44.35211.0"
+            "fileVersion": "14.42.34433.0"
           },
           "runtimes/win-x64/native/vcruntime140_1.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "14.44.35211.0"
+            "fileVersion": "14.42.34433.0"
           },
           "runtimes/win-x64/native/vcruntime140_threads.dll": {
             "rid": "win-x64",
@@ -1165,209 +1182,11 @@
           }
         }
       },
-      "Microsoft.Data.Sqlite/10.0.0-preview.7.25380.108": {
-        "dependencies": {
-          "Microsoft.Data.Sqlite.Core": "10.0.0-preview.7.25380.108",
-          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.11",
-          "SQLitePCLRaw.core": "2.1.11"
-        }
-      },
-      "Microsoft.Data.Sqlite.Core/10.0.0-preview.7.25380.108": {
-        "dependencies": {
-          "SQLitePCLRaw.core": "2.1.11"
-        },
-        "runtime": {
-          "lib/net8.0/Microsoft.Data.Sqlite.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.38108"
-          }
-        }
-      },
-      "NetTopologySuite/2.6.0": {
-        "runtime": {
-          "lib/netstandard2.1/NetTopologySuite.dll": {
-            "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.0.0.0"
-          }
-        }
-      },
-      "NetTopologySuite.Features/2.2.0": {
-        "dependencies": {
-          "NetTopologySuite": "2.6.0"
-        },
-        "runtime": {
-          "lib/netstandard2.0/NetTopologySuite.Features.dll": {
-            "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.0.0.0"
-          }
-        }
-      },
-      "NetTopologySuite.IO.GeoPackage/2.0.0": {
-        "dependencies": {
-          "NetTopologySuite": "2.6.0"
-        },
-        "runtime": {
-          "lib/netstandard2.0/NetTopologySuite.IO.GeoPackage.dll": {
-            "assemblyVersion": "2.0.0.0",
-            "fileVersion": "2.0.0.0"
-          }
-        }
-      },
-      "SQLitePCLRaw.bundle_e_sqlite3/2.1.11": {
-        "dependencies": {
-          "SQLitePCLRaw.lib.e_sqlite3": "2.1.11",
-          "SQLitePCLRaw.provider.e_sqlite3": "2.1.11"
-        },
-        "runtime": {
-          "lib/netstandard2.0/SQLitePCLRaw.batteries_v2.dll": {
-            "assemblyVersion": "2.1.11.2622",
-            "fileVersion": "2.1.11.2622"
-          }
-        }
-      },
-      "SQLitePCLRaw.core/2.1.11": {
-        "dependencies": {
-          "System.Memory": "4.5.3"
-        },
-        "runtime": {
-          "lib/netstandard2.0/SQLitePCLRaw.core.dll": {
-            "assemblyVersion": "2.1.11.2622",
-            "fileVersion": "2.1.11.2622"
-          }
-        }
-      },
-      "SQLitePCLRaw.lib.e_sqlite3/2.1.11": {
-        "runtimeTargets": {
-          "runtimes/browser-wasm/nativeassets/net9.0/e_sqlite3.a": {
-            "rid": "browser-wasm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-arm/native/libe_sqlite3.so": {
-            "rid": "linux-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-arm64/native/libe_sqlite3.so": {
-            "rid": "linux-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-armel/native/libe_sqlite3.so": {
-            "rid": "linux-armel",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-mips64/native/libe_sqlite3.so": {
-            "rid": "linux-mips64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-arm/native/libe_sqlite3.so": {
-            "rid": "linux-musl-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-arm64/native/libe_sqlite3.so": {
-            "rid": "linux-musl-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-riscv64/native/libe_sqlite3.so": {
-            "rid": "linux-musl-riscv64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-s390x/native/libe_sqlite3.so": {
-            "rid": "linux-musl-s390x",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-x64/native/libe_sqlite3.so": {
-            "rid": "linux-musl-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-ppc64le/native/libe_sqlite3.so": {
-            "rid": "linux-ppc64le",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-riscv64/native/libe_sqlite3.so": {
-            "rid": "linux-riscv64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-s390x/native/libe_sqlite3.so": {
-            "rid": "linux-s390x",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x64/native/libe_sqlite3.so": {
-            "rid": "linux-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x86/native/libe_sqlite3.so": {
-            "rid": "linux-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib": {
-            "rid": "maccatalyst-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/maccatalyst-x64/native/libe_sqlite3.dylib": {
-            "rid": "maccatalyst-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/osx-arm64/native/libe_sqlite3.dylib": {
-            "rid": "osx-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/osx-x64/native/libe_sqlite3.dylib": {
-            "rid": "osx-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-arm/native/e_sqlite3.dll": {
-            "rid": "win-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-arm64/native/e_sqlite3.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-x64/native/e_sqlite3.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-x86/native/e_sqlite3.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "SQLitePCLRaw.provider.e_sqlite3/2.1.11": {
-        "dependencies": {
-          "SQLitePCLRaw.core": "2.1.11"
-        },
-        "runtime": {
-          "lib/net6.0/SQLitePCLRaw.provider.e_sqlite3.dll": {
-            "assemblyVersion": "2.1.11.2622",
-            "fileVersion": "2.1.11.2622"
-          }
-        }
-      },
-      "System.Memory/4.5.3": {},
       "A_Domain/1.0.0": {
+        "dependencies": {
+          "MaxRev.Gdal.Core": "3.12.0.397",
+          "MaxRev.Gdal.WindowsRuntime.Minimal": "3.12.0.400"
+        },
         "runtime": {
           "A_Domain.dll": {
             "assemblyVersion": "1.0.0.0",
@@ -1378,7 +1197,9 @@
       "A_Infrastructure/1.0.0": {
         "dependencies": {
           "A_Domain": "1.0.0",
-          "D_Common": "1.0.0"
+          "D_Common": "1.0.0",
+          "MaxRev.Gdal.Core": "3.12.0.397",
+          "MaxRev.Gdal.WindowsRuntime.Minimal": "3.12.0.400"
         },
         "runtime": {
           "A_Infrastructure.dll": {
@@ -1388,6 +1209,10 @@
         }
       },
       "D_Common/1.0.0": {
+        "dependencies": {
+          "MaxRev.Gdal.Core": "3.12.0.397",
+          "MaxRev.Gdal.WindowsRuntime.Minimal": "3.12.0.400"
+        },
         "runtime": {
           "D_Common.dll": {
             "assemblyVersion": "1.0.0.0",
@@ -1403,96 +1228,19 @@
       "serviceable": false,
       "sha512": ""
     },
-    "MathNet.Numerics/6.0.0-beta2": {
+    "MaxRev.Gdal.Core/3.12.0.397": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-ew55vr5MqCEokG0jRsndoRSPNxdDvSgGwhWyxEFhzc8EuGn3TNtSGKRppCcpHnwXtjFiUvFBN+BBo75yrdKOrQ==",
-      "path": "mathnet.numerics/6.0.0-beta2",
-      "hashPath": "mathnet.numerics.6.0.0-beta2.nupkg.sha512"
+      "sha512": "sha512-WgFhy+El2jV9Zf4kHj268sytgJFtUf4Cpv6N6jxAarfzdIiHe0m1lEmyGOrFp95zWbeTdSjqwRtoywEswx95Xw==",
+      "path": "maxrev.gdal.core/3.12.0.397",
+      "hashPath": "maxrev.gdal.core.3.12.0.397.nupkg.sha512"
     },
-    "MaxRev.Gdal.Core/3.11.3.339": {
+    "MaxRev.Gdal.WindowsRuntime.Minimal/3.12.0.400": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-AtLTMWhWPZAbiVl7cPyKVjcAMzPi9beofxz7BjX5Bb2u0ZcAlx/Mighbr/m4Q4CtJd0XCen7UEz9v6XCt5jL/Q==",
-      "path": "maxrev.gdal.core/3.11.3.339",
-      "hashPath": "maxrev.gdal.core.3.11.3.339.nupkg.sha512"
-    },
-    "MaxRev.Gdal.WindowsRuntime.Minimal/3.11.3.339": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-cMNuuBga4TvkztBBCzYS5rjsS3FDWtXue9SXoEbhzrHquKPBgRvlFd5MolT2JneXH1PwcD4wHRoqAH+nX3vIdQ==",
-      "path": "maxrev.gdal.windowsruntime.minimal/3.11.3.339",
-      "hashPath": "maxrev.gdal.windowsruntime.minimal.3.11.3.339.nupkg.sha512"
-    },
-    "Microsoft.Data.Sqlite/10.0.0-preview.7.25380.108": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-zdIZJ+bZUCsKaUW23idmrSyni4K8k0D8OpeLjLgN+yw2HFSJqI/rFZfLW4Pjl3RW9oKcQ1UYUVgE3rWUScVn0A==",
-      "path": "microsoft.data.sqlite/10.0.0-preview.7.25380.108",
-      "hashPath": "microsoft.data.sqlite.10.0.0-preview.7.25380.108.nupkg.sha512"
-    },
-    "Microsoft.Data.Sqlite.Core/10.0.0-preview.7.25380.108": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-qtOWrj35m4+5bL9nPnPvRq8el+/WMXr5A2hi8t/d+QJB3UX6GIj8+krC2SyI/vuwCxvjxQ7nm7Y/jrrYrQxNdA==",
-      "path": "microsoft.data.sqlite.core/10.0.0-preview.7.25380.108",
-      "hashPath": "microsoft.data.sqlite.core.10.0.0-preview.7.25380.108.nupkg.sha512"
-    },
-    "NetTopologySuite/2.6.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-1B1OTacTd4QtFyBeuIOcThwSSLUdRZU3bSFIwM8vk36XiZlBMi3K36u74e4OqwwHRHUuJC1PhbDx4hyI266X1Q==",
-      "path": "nettopologysuite/2.6.0",
-      "hashPath": "nettopologysuite.2.6.0.nupkg.sha512"
-    },
-    "NetTopologySuite.Features/2.2.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-Uk0Sun2RtpDLMcPhPO8UFZYDtESpZmHSfqa/eskJkdOjmK2rVbo2Zm3YiT3zdtjgosypgDT/eQLiFbsPKMOgbg==",
-      "path": "nettopologysuite.features/2.2.0",
-      "hashPath": "nettopologysuite.features.2.2.0.nupkg.sha512"
-    },
-    "NetTopologySuite.IO.GeoPackage/2.0.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-Ozy3Yv3kLe8hQ3L2a/6kKJYqlxUPQDeN3vs9/o9Sw8M36TImWrVtpfAJ+bYIdCoufmO0hWPi0cfSYrlJCdPiDw==",
-      "path": "nettopologysuite.io.geopackage/2.0.0",
-      "hashPath": "nettopologysuite.io.geopackage.2.0.0.nupkg.sha512"
-    },
-    "SQLitePCLRaw.bundle_e_sqlite3/2.1.11": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-DC4nA7yWnf4UZdgJDF+9Mus4/cb0Y3Sfgi3gDnAoKNAIBwzkskNAbNbyu+u4atT0ruVlZNJfwZmwiEwE5oz9LQ==",
-      "path": "sqlitepclraw.bundle_e_sqlite3/2.1.11",
-      "hashPath": "sqlitepclraw.bundle_e_sqlite3.2.1.11.nupkg.sha512"
-    },
-    "SQLitePCLRaw.core/2.1.11": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-PK0GLFkfhZzLQeR3PJf71FmhtHox+U3vcY6ZtswoMjrefkB9k6ErNJEnwXqc5KgXDSjige2XXrezqS39gkpQKA==",
-      "path": "sqlitepclraw.core/2.1.11",
-      "hashPath": "sqlitepclraw.core.2.1.11.nupkg.sha512"
-    },
-    "SQLitePCLRaw.lib.e_sqlite3/2.1.11": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-Ev2ytaXiOlWZ4b3R67GZBsemTINslLD1DCJr2xiacpn4tbapu0Q4dHEzSvZSMnVWeE5nlObU3VZN2p81q3XOYQ==",
-      "path": "sqlitepclraw.lib.e_sqlite3/2.1.11",
-      "hashPath": "sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg.sha512"
-    },
-    "SQLitePCLRaw.provider.e_sqlite3/2.1.11": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-Y/0ZkR+r0Cg3DQFuCl1RBnv/tmxpIZRU3HUvelPw6MVaKHwYYR8YNvgs0vuNuXCMvlyJ+Fh88U1D4tah1tt6qw==",
-      "path": "sqlitepclraw.provider.e_sqlite3/2.1.11",
-      "hashPath": "sqlitepclraw.provider.e_sqlite3.2.1.11.nupkg.sha512"
-    },
-    "System.Memory/4.5.3": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-3oDzvc/zzetpTKWMShs1AADwZjQ/36HnsufHRPcOjyRAAMLDlu2iD33MBI2opxnezcVUtXyqDXXjoFMOU9c7SA==",
-      "path": "system.memory/4.5.3",
-      "hashPath": "system.memory.4.5.3.nupkg.sha512"
+      "sha512": "sha512-F/mkCecUvaNS1L67w8PSxq8JxYxfT+uKgrQDhEaoek5O9oQ35rZnvWIUuW1dBtV2QUtUvvG785HoM5sdgpiLlQ==",
+      "path": "maxrev.gdal.windowsruntime.minimal/3.12.0.400",
+      "hashPath": "maxrev.gdal.windowsruntime.minimal.3.12.0.400.nupkg.sha512"
     },
     "A_Domain/1.0.0": {
       "type": "project",

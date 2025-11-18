@@ -8,8 +8,6 @@ using Infrastructure.Helpers;
 
 namespace A_Infrastructure.DataPreperation.Sopkarl
 {
-    
-    
     public static class AntalCorrector
     {
         private static readonly string OriginalCsvPath = GetKorlistaFromKommun.GetFullPath(); 

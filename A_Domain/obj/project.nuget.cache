@@ -1,8 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "hfgYg31N3io=",
+  "dgSpecHash": "9BM4CADb5/s=",
   "success": true,
   "projectFilePath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\oscar\\.nuget\\packages\\maxrev.gdal.core\\3.12.0.397\\maxrev.gdal.core.3.12.0.397.nupkg.sha512",
+    "C:\\Users\\oscar\\.nuget\\packages\\maxrev.gdal.windowsruntime.minimal\\3.12.0.400\\maxrev.gdal.windowsruntime.minimal.3.12.0.400.nupkg.sha512"
+  ],
   "logs": []
 }
