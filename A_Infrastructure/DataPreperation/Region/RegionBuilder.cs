@@ -133,10 +133,10 @@ public class RegionBuilder
         linkLayer.CreateField(new FieldDefn("END_NODE_OID", FieldType.OFTString), 1);
         linkLayer.CreateField(new FieldDefn("Quantity", FieldType.OFTInteger), 1);
         linkLayer.CreateField(new FieldDefn("Hastighet", FieldType.OFTInteger), 1);
-        linkLayer.CreateField(new FieldDefn("Address", FieldType.OFTString), 1);
-        linkLayer.CreateField(new FieldDefn("DisposalFrequencyCode", FieldType.OFTString), 1);
+        linkLayer.CreateField(new FieldDefn("Adress", FieldType.OFTString), 1);
+        linkLayer.CreateField(new FieldDefn("FrekvensKod", FieldType.OFTString), 1);
         linkLayer.CreateField(new FieldDefn("Cost", FieldType.OFTReal), 1);
-        linkLayer.CreateField(new FieldDefn("Kvarter", FieldType.OFTInteger), 1);
+        linkLayer.CreateField(new FieldDefn("RelativeQty", FieldType.OFTReal), 1);   // ⭐ NYTT
         linkLayer.CreateField(new FieldDefn("RegionId", FieldType.OFTInteger), 1);
         linkLayer.CreateField(new FieldDefn("Length", FieldType.OFTReal), 1);
 
@@ -197,12 +197,13 @@ public class RegionBuilder
             fOut.SetField("LINKSEQUENCE_OID", seqId);
             fOut.SetField("START_NODE_OID", lf2.GetFieldAsString("START_NODE_OID"));
             fOut.SetField("END_NODE_OID", lf2.GetFieldAsString("END_NODE_OID"));
-            // fOut.SetField("Quantity", lf2.GetFieldAsInteger("Quantity"));
-            // fOut.SetField("Hastighet", lf2.GetFieldAsInteger("Hastighet"));
-            // fOut.SetField("Address", lf2.GetFieldAsString("Address"));
-            // fOut.SetField("DisposalFrequencyCode", lf2.GetFieldAsString("DisposalFrequencyCode"));
-            // fOut.SetField("Cost", lf2.GetFieldAsDouble("Cost"));
-            // fOut.SetField("Kvarter", lf2.GetFieldAsInteger("Kvarter"));
+            fOut.SetField("Quantity", lf2.GetFieldAsInteger("Quantity"));
+            fOut.SetField("Hastighet", lf2.GetFieldAsInteger("Hastighet"));
+            fOut.SetField("Adress", lf2.GetFieldAsString("Address"));
+            fOut.SetField("FrekvensKod", lf2.GetFieldAsString("FrekvensKod"));
+            fOut.SetField("Cost", lf2.GetFieldAsDouble("Cost"));
+            fOut.SetField("RelativeQty", lf2.GetFieldAsDouble("RelativeQty"));   // ⭐ viktigt
+
             if (regionId > 0)
                 fOut.SetField("RegionId", regionId);
             fOut.SetField("Length", geom.Length());
@@ -279,9 +280,9 @@ public class RegionBuilder
                 qf.Dispose();
                 continue;
             }
-            double qty = qf.GetFieldAsDouble("Quantity");
+            double relativeQty = qf.GetFieldAsDouble("RelativeQty");
             if (!quantityByRegion.ContainsKey(rid)) quantityByRegion[rid] = 0.0;
-            quantityByRegion[rid] += qty;
+            quantityByRegion[rid] += relativeQty;
             qf.Dispose();
         }
         Console.WriteLine($"✅ Summerat Quantity för {quantityByRegion.Count} regioner.");

@@ -20,5 +20,17 @@ namespace D_Common.Gpkg
 
             return new GpkgLayerWrapper(layer);
         }
+        
+        public GpkgLayerWrapper CreateLineLayer(string name, int epsg)
+        {
+            var srs = new SpatialReference(null);
+            srs.ImportFromEPSG(epsg);
+
+            var layer = _dataSource.CreateLayer(name, srs, wkbGeometryType.wkbLineString, null)
+                        ?? throw new Exception("Kunde inte skapa line-lager.");
+
+            return new GpkgLayerWrapper(layer);
+        }
+
     }
 }
