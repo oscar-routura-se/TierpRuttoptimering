@@ -6,4 +6,9 @@
         <Nullable>enable</Nullable>
         <RootNamespace>A_Domain</RootNamespace>
     </PropertyGroup>
+
+    <ItemGroup>
+      <PackageReference Include="MaxRev.Gdal.Core" Version="3.12.0.397" />
+      <PackageReference Include="MaxRev.Gdal.WindowsRuntime.Minimal" Version="3.12.0.400" />
+    </ItemGroup>
 </Project>

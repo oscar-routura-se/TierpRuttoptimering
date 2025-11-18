@@ -9,16 +9,14 @@
     </PropertyGroup>
 
     <ItemGroup>
-        <PackageReference Include="Avalonia" Version="11.3.3" />
-        <PackageReference Include="Avalonia.Desktop" Version="11.3.3" />
-        <PackageReference Include="Avalonia.ReactiveUI" Version="11.3.3" />
-        <PackageReference Include="Avalonia.ReactiveUI.Events" Version="0.10.22" />
-        <PackageReference Include="MathNet.Numerics" Version="6.0.0-beta2" />
-        <PackageReference Include="MaxRev.Gdal.Core" Version="3.11.3.339" />
-        <PackageReference Include="MaxRev.Gdal.MacosRuntime.Minimal.arm64" Version="3.11.3.339" />
         <ProjectReference Include="..\A_Application\A_Application.csproj" />
         <ProjectReference Include="..\A_Domain\A_Domain.csproj" />
         <ProjectReference Include="..\A_Infrastructure\A_Infrastructure.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <PackageReference Include="MaxRev.Gdal.Core" Version="3.12.0.397" />
+      <PackageReference Include="MaxRev.Gdal.WindowsRuntime.Minimal" Version="3.12.0.400" />
     </ItemGroup>
 
 </Project>

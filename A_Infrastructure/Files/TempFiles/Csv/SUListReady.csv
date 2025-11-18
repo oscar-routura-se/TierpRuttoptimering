@@ -1,4 +1,4 @@
-Address;Quantity;WasteType;ContainerType;TariffCode;ServiceNumber;DisposalFrequency;DisposalFrequencyCode;CollectionsPerYear;XCoordinate;YCoordinate;LinkID
+Adress;Antal;WasteType;ContainerType;TariffCode;ServiceNumber;DisposalFrequency;DisposalFrequencyCode;CollectionsPerYear;XCoordinate;YCoordinate;LinkID
 Bäggebygatan;15;Restavfall;RESTAVFALL;KÄ140RE26;103259;Onsdag jämn vecka;H200;26;6691999,258;123536,8372;
 Bäggebygatan;15;Restavfall;RESTAVFALL;KÄ140RE26;103259;Onsdag jämn vecka;H200;26;6691999,258;123536,8372;
 Västra Tämnarvägen;4;Restavfall;RESTAVFALL;KÄ240RE26;103265;Onsdag jämn vecka;H200;26;6691831,242;123454,1493;

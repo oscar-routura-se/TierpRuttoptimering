@@ -3,7 +3,7 @@ namespace A_Domain.Entities;
 public class Sopkarl
 {
     public int Id { get; set; }  // Kan komma frÃ¥n CSV eller genereras
-    public string? Address { get; set; }
+    public string? Adress { get; set; }
     public int Quantity { get; set; }
     public string? WasteType { get; set; }
     public string? ContainerType { get; set; }

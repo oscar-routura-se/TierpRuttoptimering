@@ -53,7 +53,7 @@ namespace A_Infrastructure.DataPreperation.Sopkarl
                 {
                     var unit = new A_Domain.Entities.Sopkarl
                     {
-                        Address = parts[0].Trim(),
+                        Adress = parts[0].Trim(),
                         Quantity = int.Parse(parts[2].Trim()),
                         WasteType = parts[3].Trim(),
                         ContainerType = parts[4].Trim(),
@@ -99,7 +99,7 @@ namespace A_Infrastructure.DataPreperation.Sopkarl
                 {
                     var copy = new A_Domain.Entities.Sopkarl
                     {
-                        Address = unit.Address,
+                        Adress = unit.Adress,
                         Quantity = unit.Quantity,
                         WasteType = unit.WasteType,
                         ContainerType = unit.ContainerType,
@@ -120,18 +120,18 @@ namespace A_Infrastructure.DataPreperation.Sopkarl
 
         private static List<A_Domain.Entities.Sopkarl> GroupAndSumByStreet(List<A_Domain.Entities.Sopkarl> units)
         {
-            static string CleanStreetName(string address)
+            static string CleanStreetName(string adress)
             {
-                if (string.IsNullOrWhiteSpace(address))
+                if (string.IsNullOrWhiteSpace(adress))
                     return "";
 
-                var match = Regex.Match(address, @"^[^\d]+");
-                return match.Success ? match.Value.Trim() : address.Trim();
+                var match = Regex.Match(adress, @"^[^\d]+");
+                return match.Success ? match.Value.Trim() : adress.Trim();
             }
 
             var grouped = units
                 .GroupBy(u => (
-                    Street: CleanStreetName(u.Address),
+                    Street: CleanStreetName(u.Adress),
                     WasteType: u.WasteType,
                     ContainerType: u.ContainerType,
                     FrequencyCode: u.DisposalFrequencyCode
@@ -141,7 +141,7 @@ namespace A_Infrastructure.DataPreperation.Sopkarl
                     var first = g.First();
                     return new A_Domain.Entities.Sopkarl
                     {
-                        Address = CleanStreetName(first.Address),
+                        Adress = CleanStreetName(first.Adress),
                         Quantity = g.Sum(x => x.Quantity),
                         WasteType = first.WasteType,
                         ContainerType = first.ContainerType,
@@ -166,13 +166,13 @@ namespace A_Infrastructure.DataPreperation.Sopkarl
 
             var lines = new List<string>
             {
-                "Address;Quantity;WasteType;ContainerType;TariffCode;ServiceNumber;DisposalFrequency;DisposalFrequencyCode;CollectionsPerYear;XCoordinate;YCoordinate;LinkID"
+                "Adress;Antal;WasteType;ContainerType;TariffCode;ServiceNumber;DisposalFrequency;DisposalFrequencyCode;CollectionsPerYear;XCoordinate;YCoordinate;LinkID"
             };
 
             foreach (var unit in units)
             {
                 var line = string.Join(";",
-                    unit.Address,
+                    unit.Adress,
                     unit.Quantity,
                     unit.WasteType,
                     unit.ContainerType,

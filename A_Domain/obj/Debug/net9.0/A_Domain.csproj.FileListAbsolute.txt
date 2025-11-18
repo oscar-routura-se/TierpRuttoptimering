@@ -10,3 +10,4 @@ C:\Users\oscar\RiderProjects\TierpRuttoptimering\A_Domain\obj\Debug\net9.0\A_Dom
 C:\Users\oscar\RiderProjects\TierpRuttoptimering\A_Domain\obj\Debug\net9.0\refint\A_Domain.dll
 C:\Users\oscar\RiderProjects\TierpRuttoptimering\A_Domain\obj\Debug\net9.0\A_Domain.pdb
 C:\Users\oscar\RiderProjects\TierpRuttoptimering\A_Domain\obj\Debug\net9.0\ref\A_Domain.dll
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\A_Domain\obj\Debug\net9.0\A_Domain.csproj.AssemblyReference.cache

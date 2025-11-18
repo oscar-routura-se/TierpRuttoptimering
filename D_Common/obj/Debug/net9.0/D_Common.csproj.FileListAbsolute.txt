@@ -10,3 +10,4 @@ C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Com
 C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\refint\D_Common.dll
 C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Common.pdb
 C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\ref\D_Common.dll
+C:\Users\oscar\RiderProjects\TierpRuttoptimering\D_Common\obj\Debug\net9.0\D_Common.csproj.AssemblyReference.cache
