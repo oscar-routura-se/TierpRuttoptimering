@@ -1,11 +1,16 @@
 {
   "version": 2,
-  "dgSpecHash": "IZ10t/WgmoE=",
+  "dgSpecHash": "luYkYayGJBA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Application\\A_Application.csproj",
+  "projectFilePath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Application/A_Application.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\oscar\\.nuget\\packages\\maxrev.gdal.core\\3.12.0.397\\maxrev.gdal.core.3.12.0.397.nupkg.sha512",
-    "C:\\Users\\oscar\\.nuget\\packages\\maxrev.gdal.windowsruntime.minimal\\3.12.0.400\\maxrev.gdal.windowsruntime.minimal.3.12.0.400.nupkg.sha512"
+    "/Users/alessandronotlin/.nuget/packages/avalonia/11.3.9/avalonia.11.3.9.nupkg.sha512",
+    "/Users/alessandronotlin/.nuget/packages/avalonia.buildservices/11.3.2/avalonia.buildservices.11.3.2.nupkg.sha512",
+    "/Users/alessandronotlin/.nuget/packages/avalonia.remote.protocol/11.3.9/avalonia.remote.protocol.11.3.9.nupkg.sha512",
+    "/Users/alessandronotlin/.nuget/packages/maxrev.gdal.core/3.12.0.397/maxrev.gdal.core.3.12.0.397.nupkg.sha512",
+    "/Users/alessandronotlin/.nuget/packages/maxrev.gdal.macosruntime.minimal.arm64/3.12.0.400/maxrev.gdal.macosruntime.minimal.arm64.3.12.0.400.nupkg.sha512",
+    "/Users/alessandronotlin/.nuget/packages/maxrev.gdal.windowsruntime.minimal/3.12.0.400/maxrev.gdal.windowsruntime.minimal.3.12.0.400.nupkg.sha512",
+    "/Users/alessandronotlin/.nuget/packages/microcom.runtime/0.11.0/microcom.runtime.0.11.0.nupkg.sha512"
   ],
   "logs": []
 }

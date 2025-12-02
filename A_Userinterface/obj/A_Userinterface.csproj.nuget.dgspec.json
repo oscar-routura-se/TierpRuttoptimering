@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Userinterface\\A_Userinterface.csproj": {}
+    "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Userinterface/A_Userinterface.csproj": {}
   },
   "projects": {
-    "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Application\\A_Application.csproj": {
+    "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Application/A_Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Application\\A_Application.csproj",
+        "projectUniqueName": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Application/A_Application.csproj",
         "projectName": "A_Application",
-        "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Application\\A_Application.csproj",
-        "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Application\\obj\\",
+        "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Application/A_Application.csproj",
+        "packagesPath": "/Users/alessandronotlin/.nuget/packages/",
+        "outputPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Application/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/alessandronotlin/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -26,11 +26,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\A_Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\A_Infrastructure.csproj"
+              "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Infrastructure/A_Infrastructure.csproj": {
+                "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Infrastructure/A_Infrastructure.csproj"
               },
-              "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj": {
-                "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj"
+              "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj": {
+                "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj"
               }
             }
           }
@@ -51,9 +51,17 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
             "MaxRev.Gdal.Core": {
               "target": "Package",
               "version": "[3.12.0.397, )"
+            },
+            "MaxRev.Gdal.MacosRuntime.Minimal.arm64": {
+              "target": "Package",
+              "version": "[3.12.0.400, )"
             },
             "MaxRev.Gdal.WindowsRuntime.Minimal": {
               "target": "Package",
@@ -76,21 +84,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj": {
+    "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Domain/A_Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj",
+        "projectUniqueName": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Domain/A_Domain.csproj",
         "projectName": "A_Domain",
-        "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj",
-        "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\obj\\",
+        "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Domain/A_Domain.csproj",
+        "packagesPath": "/Users/alessandronotlin/.nuget/packages/",
+        "outputPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Domain/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/alessandronotlin/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -120,9 +128,17 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
             "MaxRev.Gdal.Core": {
               "target": "Package",
               "version": "[3.12.0.397, )"
+            },
+            "MaxRev.Gdal.MacosRuntime.Minimal.arm64": {
+              "target": "Package",
+              "version": "[3.12.0.400, )"
             },
             "MaxRev.Gdal.WindowsRuntime.Minimal": {
               "target": "Package",
@@ -145,21 +161,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\A_Infrastructure.csproj": {
+    "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Infrastructure/A_Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\A_Infrastructure.csproj",
+        "projectUniqueName": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Infrastructure/A_Infrastructure.csproj",
         "projectName": "A_Infrastructure",
-        "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\A_Infrastructure.csproj",
-        "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\obj\\",
+        "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Infrastructure/A_Infrastructure.csproj",
+        "packagesPath": "/Users/alessandronotlin/.nuget/packages/",
+        "outputPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Infrastructure/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/alessandronotlin/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -171,11 +187,11 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj": {
-                "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj"
+              "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Domain/A_Domain.csproj": {
+                "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Domain/A_Domain.csproj"
               },
-              "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj": {
-                "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj"
+              "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj": {
+                "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj"
               }
             }
           }
@@ -196,9 +212,17 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
             "MaxRev.Gdal.Core": {
               "target": "Package",
               "version": "[3.12.0.397, )"
+            },
+            "MaxRev.Gdal.MacosRuntime.Minimal.arm64": {
+              "target": "Package",
+              "version": "[3.12.0.400, )"
             },
             "MaxRev.Gdal.WindowsRuntime.Minimal": {
               "target": "Package",
@@ -221,21 +245,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Userinterface\\A_Userinterface.csproj": {
+    "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Userinterface/A_Userinterface.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Userinterface\\A_Userinterface.csproj",
+        "projectUniqueName": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Userinterface/A_Userinterface.csproj",
         "projectName": "A_Userinterface",
-        "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Userinterface\\A_Userinterface.csproj",
-        "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Userinterface\\obj\\",
+        "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Userinterface/A_Userinterface.csproj",
+        "packagesPath": "/Users/alessandronotlin/.nuget/packages/",
+        "outputPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Userinterface/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/alessandronotlin/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -247,14 +271,14 @@
           "net9.0": {
             "targetAlias": "net9.0",
             "projectReferences": {
-              "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Application\\A_Application.csproj": {
-                "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Application\\A_Application.csproj"
+              "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Application/A_Application.csproj": {
+                "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Application/A_Application.csproj"
               },
-              "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj": {
-                "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Domain\\A_Domain.csproj"
+              "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Domain/A_Domain.csproj": {
+                "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Domain/A_Domain.csproj"
               },
-              "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\A_Infrastructure.csproj": {
-                "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\A_Infrastructure\\A_Infrastructure.csproj"
+              "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Infrastructure/A_Infrastructure.csproj": {
+                "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/A_Infrastructure/A_Infrastructure.csproj"
               }
             }
           }
@@ -275,9 +299,17 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
             "MaxRev.Gdal.Core": {
               "target": "Package",
               "version": "[3.12.0.397, )"
+            },
+            "MaxRev.Gdal.MacosRuntime.Minimal.arm64": {
+              "target": "Package",
+              "version": "[3.12.0.400, )"
             },
             "MaxRev.Gdal.WindowsRuntime.Minimal": {
               "target": "Package",
@@ -300,21 +332,21 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj": {
+    "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj",
+        "projectUniqueName": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj",
         "projectName": "D_Common",
-        "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj",
-        "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\obj\\",
+        "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj",
+        "packagesPath": "/Users/alessandronotlin/.nuget/packages/",
+        "outputPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/alessandronotlin/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -344,9 +376,17 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
             "MaxRev.Gdal.Core": {
               "target": "Package",
               "version": "[3.12.0.397, )"
+            },
+            "MaxRev.Gdal.MacosRuntime.Minimal.arm64": {
+              "target": "Package",
+              "version": "[3.12.0.400, )"
             },
             "MaxRev.Gdal.WindowsRuntime.Minimal": {
               "target": "Package",
@@ -369,7 +409,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

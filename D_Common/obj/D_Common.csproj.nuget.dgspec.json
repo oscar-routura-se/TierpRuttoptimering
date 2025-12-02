@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj": {}
+    "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj": {}
   },
   "projects": {
-    "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj": {
+    "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj",
+        "projectUniqueName": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj",
         "projectName": "D_Common",
-        "projectPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\D_Common.csproj",
-        "packagesPath": "C:\\Users\\oscar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\oscar\\RiderProjects\\TierpRuttoptimering\\D_Common\\obj\\",
+        "projectPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/D_Common.csproj",
+        "packagesPath": "/Users/alessandronotlin/.nuget/packages/",
+        "outputPath": "/Users/alessandronotlin/RiderProjects/TierpRuttoptimering/D_Common/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\oscar\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "/Users/alessandronotlin/.nuget/NuGet/NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net9.0"
@@ -44,9 +44,17 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.3.9, )"
+            },
             "MaxRev.Gdal.Core": {
               "target": "Package",
               "version": "[3.12.0.397, )"
+            },
+            "MaxRev.Gdal.MacosRuntime.Minimal.arm64": {
+              "target": "Package",
+              "version": "[3.12.0.400, )"
             },
             "MaxRev.Gdal.WindowsRuntime.Minimal": {
               "target": "Package",
@@ -69,7 +77,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
